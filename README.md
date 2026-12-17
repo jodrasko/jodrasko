@@ -9,11 +9,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/jovana-draskovic" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Jovana Draskovic LinkedIn" height="30" width="40" /></a>
-</p>
-<p align="left">
-<a href="https://jovanadraskovic.ca" target="blank"><img align="center" src="https://icons8.com/icon/XhDBVc7IBFl9/resume-website
-" alt="Jovana Draskovic Portfolio Site" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/jovana-draskovic" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Jovana Draskovic LinkedIn" height="30" width="40" /></a> 
+<a href="https://jovanadraskovic.ca" target="blank"><img width="30" height="48" src="https://img.icons8.com/fluency/48/resume-website.png" alt="resume-website"/></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
