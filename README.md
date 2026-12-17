@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **React Native and AWS**
 
-- 📫 How to reach me **is on LinkedIn**
+- 📫 How to reach me **is on LinkedIn, Portfolio Site**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
