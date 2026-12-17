@@ -1,5 +1,5 @@
 <h1 align="left">Hello, I'm Jovana (she/her)! 👋</h1>
-<h3 align="center">I am a Full-Stack Developer and UX Designer. I build full-stack applications with a designer's eye — focused on experiences that feel as good as they work.</h3>
+<h3 align="center">I am a Frontend-focused developer who goes full-stack when needed. I build web and mobile apps with a designer's eye.</h3>
 
 - 🔭 I’m currently working on a **react native mobile application**
 
