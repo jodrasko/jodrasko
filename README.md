@@ -11,6 +11,10 @@
 <p align="left">
 <a href="https://www.linkedin.com/in/jovana-draskovic" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Jovana Draskovic LinkedIn" height="30" width="40" /></a>
 </p>
+<p align="left">
+<a href="https://jovanadraskovic.ca" target="blank"><img align="center" src="https://icons8.com/icon/XhDBVc7IBFl9/resume-website
+" alt="Jovana Draskovic Portfolio Site" height="30" width="40" /></a>
+</p>
 
 <h3 align="left">Languages and Tools:</h3>
 <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
